@@ -1,0 +1,23 @@
+src/treg/config.py
+  s_68d491ce13b596::t_b964799b5fdc4b 1505-1508
+src/treg/oauth_providers.py
+  s_68d491ce13b596::t_3b7c369dd1acb7 2237-2242,2244-2247,2250
+tests/conftest.py
+  s_68d491ce13b596::t_c5c390fb647c6f 139
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c26bf979682b82f6a29052b4f32ba2e71fd46e47",
+  "prompts": {},
+  "sessions": {
+    "s_68d491ce13b596": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "569e85a2-79bd-48f2-bf7e-f3b164d27b51",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Taras Shynkarenko <contact@tarasshynkarenko.com>"
+    }
+  }
+}
