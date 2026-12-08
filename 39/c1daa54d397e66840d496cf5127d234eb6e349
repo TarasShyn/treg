@@ -1,0 +1,19 @@
+tests/test_agent_payments.py
+  s_68d491ce13b596::t_cff33f8a0d5156 307-308
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "39c1daa54d397e66840d496cf5127d234eb6e349",
+  "prompts": {},
+  "sessions": {
+    "s_68d491ce13b596": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "569e85a2-79bd-48f2-bf7e-f3b164d27b51",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Taras Shynkarenko <contact@tarasshynkarenko.com>"
+    }
+  }
+}
